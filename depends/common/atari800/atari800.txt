@@ -1,1 +1,1 @@
-atari800 https://github.com/libretro/libretro-atari800/archive/4e7fbc73765c1a9670c7506616046ad1d4ccda51.tar.gz
+atari800 https://github.com/libretro/libretro-atari800/archive/87ed799f7c7f4366f4253169a1cddc7efb9ab80d.tar.gz

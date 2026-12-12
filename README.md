@@ -6,7 +6,7 @@ Atari800 is an emulator for Atari 8-bit computer systems (400, 800, 600 XL, 800X
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
