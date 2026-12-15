@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.atari800\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-01-30 02:44i\n"
-"PO-Revision-Date: 2026-12-15 11:27+0000\n"
+"PO-Revision-Date: 2026-12-15 11:52+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-atari800/es_es/>\n"
 "Language: es_es\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 msgctxt "Addon Summary"
 msgid "Atari - 400/800/600XL/800XL/130XE/5200 (Atari800)"
-msgstr "Atari - 5200 (Atari800)"
+msgstr "Atari - 400/800/600XL/800XL/130XE/5200 (Atari800)"
 
 msgctxt "Addon Description"
 msgid "Atari800 is an emulator for Atari 8-bit computer systems (400, 800, 600 XL, 800XL, 130XE and 5200)."
@@ -59,7 +59,7 @@ msgstr "Activar el Modo Pala"
 
 msgctxt "#30014"
 msgid "Paddle Movement Speed"
-msgstr "Velocidad de Movimiento de la Paleta"
+msgstr "Velocidad de Movimiento de la Pala"
 
 msgctxt "#30015"
 msgid "Digital Joystick Sensitivity"
@@ -79,11 +79,11 @@ msgstr "Definiciones Teclado Atari"
 
 msgctxt "#30019"
 msgid "Internal BASIC (hold OPTION on boot) (Restart)"
-msgstr "BASIC interno (mantener pulsado OPTION al arrancar) (Reiniciar)"
+msgstr "BASIC interno (mantener pulsado OPTION al arrancar) (Reinicio)"
 
 msgctxt "#30020"
 msgid "Boot from Cassette (Reboot)"
-msgstr "Arrancar desde Casete (reiniciar)"
+msgstr "Arrancar desde Casete (Reinicio)"
 
 msgctxt "#30022"
 msgid "Color tint/hue"
@@ -103,7 +103,7 @@ msgstr "Brillo de color"
 
 msgctxt "#30026"
 msgid "Color gamma"
-msgstr "Gama de color"
+msgstr "Gamma de color"
 
 msgctxt "#30027"
 msgid "Atari XEGS keyboard"
@@ -119,7 +119,7 @@ msgstr "POKEY estéreo (Reinicio)"
 
 msgctxt "#30031"
 msgid "GTIA delay (colorburst phase)"
-msgstr "Retardo GTIA (fase quemado de color)"
+msgstr "Retardo GTIA (fase de la ráfaga de color)"
 
 msgctxt "#30032"
 msgid "External Palette"
@@ -207,7 +207,7 @@ msgstr "Sistema"
 
 msgctxt "#30053"
 msgid "Emulated machine and hardware: Atari system model, OS and BASIC ROMs, RAM expansions, and add-on hardware.  Most take effect after a restart."
-msgstr "Máquina y hardware emulados: Modelo de sistema Atari, SO y las ROM en BASIC, extensiones de RAM, y complementos de hardware.  Muchos toman efecto tras un reinicio."
+msgstr "Máquina y hardware emulados: modelo de sistema Atari, ROM del SO y de BASIC, ampliaciones de RAM y hardware adicional.  La mayoría surten efecto tras un reinicio."
 
 msgctxt "#30054"
 msgid "Select system emulated.  Atari 5200 for Atari 5200 console games.  400/800 (OS B) for <48K games or ones that require OS/B.  800XL (64K) works for most content.  130XE (128K), Modern XL/XE(320K Compy Shop),  Modern XL/XE(576K), Modern XL/XE(1088K) for content that needs more than 64K.  Atari XE Game System for the Atari XE Game System or XEGS console games."
@@ -251,7 +251,7 @@ msgstr "Activar para contenido que necesite Atari BASIC para ejecutarse.  Es nec
 
 msgctxt "#30064"
 msgid "Select the operating-system ROM revision used by the Atari 400/800. 'Auto' picks a revision automatically. 'AltirraOS' uses the bundled open-source replacement ROM (no original ROM required). Other revisions require the matching ROM file in the system directory."
-msgstr "Define la versión del sistema operativo ROM usado en el Atari 400/800. 'Auto' escoge la versión automáticamente. 'AtirraOS' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
+msgstr "Define la versión de la ROM del sistema operativo usada en el Atari 400/800. 'Auto' escoge la versión automáticamente. 'AltirraOS' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
 
 msgctxt "#30065"
 msgid "Auto"
@@ -263,15 +263,15 @@ msgstr "AltirraOS (precargado)"
 
 msgctxt "#30067"
 msgid "Select the operating-system ROM revision used by the Atari XL/XE/XEGS. 'Auto' picks a revision automatically. 'AltirraOS' uses the bundled open-source replacement ROM (no original ROM required). Other revisions require the matching ROM file in the system directory."
-msgstr "Define la versión del sistema operativo ROM usado en el Atari XL/XE/XEGS. 'Auto' escoge la versión automáticamente. 'AtirraOS' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
+msgstr "Define la versión de la ROM del sistema operativo usada en el Atari XL/XE/XEGS. 'Auto' escoge la versión automáticamente. 'AltirraOS' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
 
 msgctxt "#30068"
 msgid "Select the BIOS ROM revision used by the Atari 5200. 'Auto' picks a revision automatically. 'AltirraOS' uses the bundled open-source replacement ROM (no original ROM required). Other revisions require the matching ROM file in the system directory."
-msgstr "Define la versión de BIOS ROM usado en el Atari 5200. 'Auto' escoge la versión automáticamente. 'AtirraOS' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
+msgstr "Define la versión de la ROM de BIOS usada en el Atari 5200. 'Auto' escoge la versión automáticamente. 'AltirraOS' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
 
 msgctxt "#30069"
 msgid "Select the Atari BASIC ROM revision. 'Auto' picks a revision automatically. 'Altirra BASIC' uses the bundled open-source replacement (no original ROM required). Other revisions require the matching ROM file in the system directory."
-msgstr "Define la versión del BASIC ROM usado en el Atari. 'Auto' escoge la versión automáticamente. 'Atirra BASIC' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
+msgstr "Define la versión de la ROM de Atari BASIC. 'Auto' escoge la versión automáticamente. 'Altirra BASIC' usa el reemplazo de código abierto de la ROM (no se necesita la original). Otras versiones necesitan el archivo de ROM correspondiente en la carpeta de sistema."
 
 msgctxt "#30070"
 msgid "Altirra BASIC (built-in)"
@@ -299,7 +299,7 @@ msgstr "Emula la expansión de RAM con conmutación de bancos compatible con Axl
 
 msgctxt "#30076"
 msgid "The real Axlon board mirrored its bank-select register at $0FC0-$0FFF; some compatibles did not. Enable for full Axlon compatibility."
-msgstr "La placa Axlon original replicaba su registro de selección de banco en el rango $0FC0-$0FFF; algunos sistemas compatibles no lo hacían. Activa esta opción para lograr una compatibilidad total con Axlon."
+msgstr "La placa Axlon original replicaba su registro de selección de banco en el rango $0FC0-$0FFF; algunos sistemas compatibles no lo hacían. Activar esta opción permite lograr una compatibilidad total con Axlon."
 
 msgctxt "#30077"
 msgid "Enable MapRAM RAM-under-ROM mapping (Atari XL/XE only), mirroring the OS ROM into RAM for a small speed-up used by some enhanced systems."
@@ -323,7 +323,7 @@ msgstr "Emular el cartucho de reloj en tiempo real ICD R-Time 8."
 
 msgctxt "#30082"
 msgid "Emulates the Atari Stereo Sound Mod (second POKEY chip at $D210-$D21F on 800/XL/XE). Stock 800/XL/XE has only one POKEY -- leave this disabled for authentic behavior. Some games (Bounty Bob Strikes Back, Road Race) use POKEY register mirroring tricks that lock up or lose audio when stereo is enabled. The Atari 5200 always uses mono regardless of this setting."
-msgstr "Emula el Mod de Sonido Estéreo Atari (un segundo chip POKEY en el rango $D210-$D21F en los 800/XL/XE). Los modelos 800/XL/XE originales solo cuentan con un chip POKEY; mantén esta opción desactivada para obtener un comportamiento auténtico. Algunos juegos (Bounty Bob Strikes Back, Road Race) emplean técnicas de duplicación de registros del POKEY que provocan bloqueos o la pérdida de audio cuando el modo estéreo está activado. La Atari 5200 siempre utiliza sonido monoaural, independientemente de esta configuración."
+msgstr "Emula el Mod de Sonido Estéreo Atari (un segundo chip POKEY en el rango $D210-$D21F en los 800/XL/XE). Los modelos 800/XL/XE originales solo cuentan con un chip POKEY; se recomienda mantener esta opción desactivada para obtener un comportamiento auténtico. Algunos juegos (Bounty Bob Strikes Back, Road Race) emplean técnicas de duplicación de registros del POKEY que provocan bloqueos o la pérdida de audio cuando el modo estéreo está activado. La Atari 5200 siempre utiliza sonido monoaural, independientemente de esta configuración."
 
 msgctxt "#30083"
 msgid "If the Atari800 legacy configuration file, .atari800.cfg, is found, it will be loaded, and if not found, a new will be created."
@@ -343,7 +343,7 @@ msgstr "Elegir si el sistema emulado es NTSC (60hz) o PAL (50hz)"
 
 msgctxt "#30087"
 msgid "Set Hi-Res Artifacting mode used.  Typically dependant on the actual emulated system.  Pick the color combination that pleases you."
-msgstr "Ajusta el modo Artefactos Alta Resolución.  Depnde del sistema emulado.  Escoge la combinación de colores que prefieras."
+msgstr "Ajusta el modo Artefactos Alta Resolución.  Depende del sistema emulado.  Permite elegir la combinación de colores preferida."
 
 msgctxt "#30088"
 msgid "None "
@@ -375,7 +375,7 @@ msgstr "Ajusta el brillo de color emulado entre -2.0 y 2.0."
 
 msgctxt "#30095"
 msgid "Set emulated color gamma between 1.0 and 3.5."
-msgstr "Ajusta la gama de color emulado entre 1.0 y 3.5."
+msgstr "Ajusta la gamma de color emulado entre 1.0 y 3.5."
 
 msgctxt "#30096"
 msgid "2.35 (Default)"
@@ -391,7 +391,7 @@ msgstr "Por defecto"
 
 msgctxt "#30099"
 msgid "Use one of the default External Palettes. If this option is selected, it will override any External Palette configured in the Legacy CFG file."
-msgstr "Usar una de las Paletas Externas predeterminadas. Si se selecciona esta opción, esta prevalecerá sobre cualquier Paleta Externa configurada en el archivo CFG."
+msgstr "Usar una de las Paletas Externas por defecto. Si se selecciona esta opción, esta prevalecerá sobre cualquier Paleta Externa configurada en el archivo CFG."
 
 msgctxt "#30100"
 msgid "Gray"
@@ -435,7 +435,7 @@ msgstr "Joy 2B+"
 
 msgctxt "#30110"
 msgid "Use analog stick and digital pad to control paddle games.  Dual Stick and Swap Ports will be de-activated if this is enabled"
-msgstr "Usa la palanca analógica y el mando digital para controlar juegos de palla.  Doble Palanca e Intercambiar Puertos se desactivarán si se activa esto"
+msgstr "Usa la palanca analógica y el mando digital para controlar juegos de pala.  Doble Palanca e Intercambiar Puertos se desactivarán si se activa esto"
 
 msgctxt "#30111"
 msgid "Determines how fast the paddle will move."
@@ -571,7 +571,7 @@ msgstr "Define si el teclado del Atari XEGS está conectado o desconectado. Si '
 
 msgctxt "#30144"
 msgid "Show or hide the on-screen virtual keyboard overlay. It can also be toggled in-game with the mapped controller button (L3 for the Atari joystick, R3 for the 5200). To toggle it with a keyboard key, bind that key to the 'L3' RetroPad button in Settings > Input > Port 1 Controls."
-msgstr "Muestra u oculta el teclado virtual en pantalla. También es posible hacerlo durante el juego mediante el botón asignado en el mando (L3 para el joystick de Atari, R3 para el de la 5200). Para hacerlo mediante el teclado, asigna una tecla al botón 'L3' del RetroPad en Configuración > Entrada > Controles del puerto 1."
+msgstr "Muestra u oculta el teclado virtual en pantalla. También es posible hacerlo durante el juego mediante el botón asignado en el mando (L3 para el joystick de Atari, R3 para el de la 5200). Para hacerlo mediante el teclado, es necesario asignar una tecla al botón 'L3' del RetroPad en Configuración > Entrada > Controles del puerto 1."
 
 msgctxt "#30145"
 msgid ""
@@ -606,7 +606,7 @@ msgstr ""
 "5200 *  \"Tecla Num * \". # \"Tecla =\"\n"
 " \n"
 "5200 Teclas 0-9 \"Teclas 0-9\".\n"
-"Pausa \"P\", Reinicio\"R\".\n"
+"Pausa \"P\", Reinicio \"R\".\n"
 " \n"
 "'Consola' tecla Opción \"F2\", Select \"F3\",\n"
 "Start \"F4\".\n"
@@ -615,7 +615,7 @@ msgstr ""
 
 msgctxt "#30146"
 msgid "Autofire mode for all joystick ports.  Fire: autofire while the fire button is held.  Always: continuous autofire without holding the button."
-msgstr "Modo autodisparo para todos los puertos de joystick.  Disparo: Autodisparo mientras el botón de disparo se mantiente.  Siempre: Dispara continuamente sin tener que mantener el botón."
+msgstr "Modo autodisparo para todos los puertos de joystick.  Disparo: Autodisparo mientras el botón de disparo se mantiene.  Siempre: Dispara continuamente sin tener que mantener el botón."
 
 msgctxt "#30147"
 msgid "While fire held"
@@ -631,7 +631,7 @@ msgstr "Contenido"
 
 msgctxt "#30150"
 msgid "Disk, tape and cartridge loading behaviour: SIO acceleration, cassette boot, binary-load speed, cartridge autodetect, and host P:/R: device redirection."
-msgstr "Comportamiento de carga de disco, cinta y cartucho: Aceleración SIO, arranque de cassete, velocidad de carga, autodetección de cartucho y directiva de redirección P:/R:."
+msgstr "Comportamiento de carga de disco, cinta y cartucho: aceleración SIO, arranque desde casete, velocidad de carga de binarios, autodetección de cartucho y redirección de los dispositivos P:/R: al sistema anfitrión."
 
 msgctxt "#30151"
 msgid "Enable the P: printer device SIO patch."
@@ -639,1479 +639,1479 @@ msgstr "Activar parche SIO para impresora P:"
 
 msgctxt "#30152"
 msgid "Enable the R: serial device SIO patch (Atari 850 emulation / Coder's Cable)."
-msgstr "Activar parche SIO de dispositivo serie R: (emulacion Atari 850/ Cable Codificador)."
+msgstr "Activar parche SIO de dispositivo serie R: (emulación de Atari 850 / Coder's Cable)."
 
 msgctxt "#30153"
 msgid "Load DOS binary (.xex) files at the slower, more accurate original speed instead of instantly."
-msgstr "Cargar binarios DOS (.xex) lentamente, mas parecido a la velocidad original en lugar de instantáneamente."
+msgstr "Cargar binarios DOS (.xex) a la velocidad original, más lenta y precisa, en lugar de instantáneamente."
 
 msgctxt "#30154"
 msgid "This enables ALL SIO acceleration.  Enabled improves loading speed for Disk and Cassette images.  Disable only for protected disk (.ATX) and protected cassette images.  Reboot required if change made while loading a cassette image."
-msgstr "Esto activa TODA la aceleracion SIO.  Activa la velocidad de carga mejorada de Discos y Cintas.  Desactivada solo para discos y cintas protegidas (.ATX)  Necesita reiniciar si se cambia mientras se carga una cinta."
+msgstr "Activa TODA la aceleración SIO.  Activada, mejora la velocidad de carga de las imágenes de disco y casete.  Desactivar solo con imágenes de disco protegidas (.ATX) y de casete protegidas.  Es necesario reiniciar si se cambia mientras se carga una imagen de casete."
 
 msgctxt "#30155"
 msgid "Forces emulated system to boot from autoboot cassette images by holding down the \"START\" key on boot."
-msgstr ""
+msgstr "Fuerza al sistema emulado a arrancar desde imágenes de casete con arranque automático manteniendo pulsada la tecla \"START\" al arrancar."
 
 msgctxt "#30156"
 msgid "On-Screen Display"
-msgstr ""
+msgstr "Visualización en Pantalla"
 
 msgctxt "#30157"
 msgid "On-screen indicators drawn over the emulation: emulation speed, disk/tape activity, sector/block counter, and 1200XL LEDs."
-msgstr ""
+msgstr "Indicadores superpuestos a la emulación: velocidad de emulación, actividad de disco/cinta, contador de sector/bloque y LED del 1200XL."
 
 msgctxt "#30158"
 msgid "Overlay the emulation speed as a percentage on screen."
-msgstr ""
+msgstr "Superpone en pantalla la velocidad de emulación en porcentaje."
 
 msgctxt "#30159"
 msgid "Overlay a disk-drive / tape activity indicator on screen."
-msgstr ""
+msgstr "Superpone en pantalla un indicador de actividad de la unidad de disco/cinta."
 
 msgctxt "#30160"
 msgid "Overlay the current disk sector / tape block number on screen."
-msgstr ""
+msgstr "Superpone en pantalla el número del sector de disco/bloque de cinta actual."
 
 msgctxt "#30161"
 msgid "Overlay the two 1200XL keyboard LEDs on screen (Atari 1200XL only)."
-msgstr ""
+msgstr "Superpone en pantalla los dos LED del teclado del 1200XL (solo Atari 1200XL)."
 
 msgctxt "#30162"
 msgid "Rev. A NTSC"
-msgstr ""
+msgstr "Rev. A NTSC"
 
 msgctxt "#30163"
 msgid "Rev. A PAL"
-msgstr ""
+msgstr "Rev. A PAL"
 
 msgctxt "#30164"
 msgid "Rev. B NTSC"
-msgstr ""
+msgstr "Rev. B NTSC"
 
 msgctxt "#30165"
 msgid "AA00 Rev. 10"
-msgstr ""
+msgstr "AA00 Rev. 10"
 
 msgctxt "#30166"
 msgid "AA01 Rev. 11"
-msgstr ""
+msgstr "AA01 Rev. 11"
 
 msgctxt "#30167"
 msgid "BB00 Rev. 1"
-msgstr ""
+msgstr "BB00 Rev. 1"
 
 msgctxt "#30168"
 msgid "BB01 Rev. 2"
-msgstr ""
+msgstr "BB01 Rev. 2"
 
 msgctxt "#30169"
 msgid "BB02 Rev. 3"
-msgstr ""
+msgstr "BB02 Rev. 3"
 
 msgctxt "#30170"
 msgid "BB02 Rev. 3 Ver. 4"
-msgstr ""
+msgstr "BB02 Rev. 3 Ver. 4"
 
 msgctxt "#30171"
 msgid "CC01 Rev. 4"
-msgstr ""
+msgstr "CC01 Rev. 4"
 
 msgctxt "#30172"
 msgid "BB01 Rev. 3"
-msgstr ""
+msgstr "BB01 Rev. 3"
 
 msgctxt "#30173"
 msgid "BB01 Rev. 4"
-msgstr ""
+msgstr "BB01 Rev. 4"
 
 msgctxt "#30174"
 msgid "BB01 Rev. 59"
-msgstr ""
+msgstr "BB01 Rev. 59"
 
 msgctxt "#30175"
 msgid "BB01 Rev. 59 alt."
-msgstr ""
+msgstr "BB01 Rev. 59 alt."
 
 msgctxt "#30176"
 msgid "Original"
-msgstr ""
+msgstr "Original"
 
 msgctxt "#30177"
 msgid "Rev. A"
-msgstr ""
+msgstr "Rev. A"
 
 msgctxt "#30178"
 msgid "Rev. B"
-msgstr ""
+msgstr "Rev. B"
 
 msgctxt "#30179"
 msgid "Rev. C"
-msgstr ""
+msgstr "Rev. C"
 
 msgctxt "#30180"
 msgid "128 KB"
-msgstr ""
+msgstr "128 KB"
 
 msgctxt "#30181"
 msgid "256 KB"
-msgstr ""
+msgstr "256 KB"
 
 msgctxt "#30182"
 msgid "512 KB"
-msgstr ""
+msgstr "512 KB"
 
 msgctxt "#30183"
 msgid "1 MB"
-msgstr ""
+msgstr "1 MB"
 
 msgctxt "#30184"
 msgid "2 MB"
-msgstr ""
+msgstr "2 MB"
 
 msgctxt "#30185"
 msgid "4 MB"
-msgstr ""
+msgstr "4 MB"
 
 msgctxt "#30186"
 msgid "blue/brown 1"
-msgstr ""
+msgstr "azul/marrón 1"
 
 msgctxt "#30187"
 msgid "blue/brown 2"
-msgstr ""
+msgstr "azul/marrón 2"
 
 msgctxt "#30188"
 msgid "GTIA"
-msgstr ""
+msgstr "GTIA"
 
 msgctxt "#30189"
 msgid "CTIA"
-msgstr ""
+msgstr "CTIA"
 
 msgctxt "#30190"
 msgid "-1.00"
-msgstr ""
+msgstr "-1.00"
 
 msgctxt "#30191"
 msgid "-0.98"
-msgstr ""
+msgstr "-0.98"
 
 msgctxt "#30192"
 msgid "-0.96"
-msgstr ""
+msgstr "-0.96"
 
 msgctxt "#30193"
 msgid "-0.94"
-msgstr ""
+msgstr "-0.94"
 
 msgctxt "#30194"
 msgid "-0.92"
-msgstr ""
+msgstr "-0.92"
 
 msgctxt "#30195"
 msgid "-0.90"
-msgstr ""
+msgstr "-0.90"
 
 msgctxt "#30196"
 msgid "-0.88"
-msgstr ""
+msgstr "-0.88"
 
 msgctxt "#30197"
 msgid "-0.86"
-msgstr ""
+msgstr "-0.86"
 
 msgctxt "#30198"
 msgid "-0.84"
-msgstr ""
+msgstr "-0.84"
 
 msgctxt "#30199"
 msgid "-0.82"
-msgstr ""
+msgstr "-0.82"
 
 msgctxt "#30200"
 msgid "-0.80"
-msgstr ""
+msgstr "-0.80"
 
 msgctxt "#30201"
 msgid "-0.78"
-msgstr ""
+msgstr "-0.78"
 
 msgctxt "#30202"
 msgid "-0.76"
-msgstr ""
+msgstr "-0.76"
 
 msgctxt "#30203"
 msgid "-0.74"
-msgstr ""
+msgstr "-0.74"
 
 msgctxt "#30204"
 msgid "-0.72"
-msgstr ""
+msgstr "-0.72"
 
 msgctxt "#30205"
 msgid "-0.70"
-msgstr ""
+msgstr "-0.70"
 
 msgctxt "#30206"
 msgid "-0.68"
-msgstr ""
+msgstr "-0.68"
 
 msgctxt "#30207"
 msgid "-0.66"
-msgstr ""
+msgstr "-0.66"
 
 msgctxt "#30208"
 msgid "-0.64"
-msgstr ""
+msgstr "-0.64"
 
 msgctxt "#30209"
 msgid "-0.62"
-msgstr ""
+msgstr "-0.62"
 
 msgctxt "#30210"
 msgid "-0.60"
-msgstr ""
+msgstr "-0.60"
 
 msgctxt "#30211"
 msgid "-0.58"
-msgstr ""
+msgstr "-0.58"
 
 msgctxt "#30212"
 msgid "-0.56"
-msgstr ""
+msgstr "-0.56"
 
 msgctxt "#30213"
 msgid "-0.54"
-msgstr ""
+msgstr "-0.54"
 
 msgctxt "#30214"
 msgid "-0.52"
-msgstr ""
+msgstr "-0.52"
 
 msgctxt "#30215"
 msgid "-0.50"
-msgstr ""
+msgstr "-0.50"
 
 msgctxt "#30216"
 msgid "-0.48"
-msgstr ""
+msgstr "-0.48"
 
 msgctxt "#30217"
 msgid "-0.46"
-msgstr ""
+msgstr "-0.46"
 
 msgctxt "#30218"
 msgid "-0.44"
-msgstr ""
+msgstr "-0.44"
 
 msgctxt "#30219"
 msgid "-0.42"
-msgstr ""
+msgstr "-0.42"
 
 msgctxt "#30220"
 msgid "-0.40"
-msgstr ""
+msgstr "-0.40"
 
 msgctxt "#30221"
 msgid "-0.38"
-msgstr ""
+msgstr "-0.38"
 
 msgctxt "#30222"
 msgid "-0.36"
-msgstr ""
+msgstr "-0.36"
 
 msgctxt "#30223"
 msgid "-0.34"
-msgstr ""
+msgstr "-0.34"
 
 msgctxt "#30224"
 msgid "-0.32"
-msgstr ""
+msgstr "-0.32"
 
 msgctxt "#30225"
 msgid "-0.30"
-msgstr ""
+msgstr "-0.30"
 
 msgctxt "#30226"
 msgid "-0.28"
-msgstr ""
+msgstr "-0.28"
 
 msgctxt "#30227"
 msgid "-0.26"
-msgstr ""
+msgstr "-0.26"
 
 msgctxt "#30228"
 msgid "-0.24"
-msgstr ""
+msgstr "-0.24"
 
 msgctxt "#30229"
 msgid "-0.22"
-msgstr ""
+msgstr "-0.22"
 
 msgctxt "#30230"
 msgid "-0.20"
-msgstr ""
+msgstr "-0.20"
 
 msgctxt "#30231"
 msgid "-0.18"
-msgstr ""
+msgstr "-0.18"
 
 msgctxt "#30232"
 msgid "-0.16"
-msgstr ""
+msgstr "-0.16"
 
 msgctxt "#30233"
 msgid "-0.14"
-msgstr ""
+msgstr "-0.14"
 
 msgctxt "#30234"
 msgid "-0.12"
-msgstr ""
+msgstr "-0.12"
 
 msgctxt "#30235"
 msgid "-0.10"
-msgstr ""
+msgstr "-0.10"
 
 msgctxt "#30236"
 msgid "-0.08"
-msgstr ""
+msgstr "-0.08"
 
 msgctxt "#30237"
 msgid "-0.06"
-msgstr ""
+msgstr "-0.06"
 
 msgctxt "#30238"
 msgid "-0.04"
-msgstr ""
+msgstr "-0.04"
 
 msgctxt "#30239"
 msgid "-0.02"
-msgstr ""
+msgstr "-0.02"
 
 msgctxt "#30240"
 msgid "0.02"
-msgstr ""
+msgstr "0.02"
 
 msgctxt "#30241"
 msgid "0.04"
-msgstr ""
+msgstr "0.04"
 
 msgctxt "#30242"
 msgid "0.06"
-msgstr ""
+msgstr "0.06"
 
 msgctxt "#30243"
 msgid "0.08"
-msgstr ""
+msgstr "0.08"
 
 msgctxt "#30244"
 msgid "0.10"
-msgstr ""
+msgstr "0.10"
 
 msgctxt "#30245"
 msgid "0.12"
-msgstr ""
+msgstr "0.12"
 
 msgctxt "#30246"
 msgid "0.14"
-msgstr ""
+msgstr "0.14"
 
 msgctxt "#30247"
 msgid "0.16"
-msgstr ""
+msgstr "0.16"
 
 msgctxt "#30248"
 msgid "0.18"
-msgstr ""
+msgstr "0.18"
 
 msgctxt "#30249"
 msgid "0.20"
-msgstr ""
+msgstr "0.20"
 
 msgctxt "#30250"
 msgid "0.22"
-msgstr ""
+msgstr "0.22"
 
 msgctxt "#30251"
 msgid "0.24"
-msgstr ""
+msgstr "0.24"
 
 msgctxt "#30252"
 msgid "0.26"
-msgstr ""
+msgstr "0.26"
 
 msgctxt "#30253"
 msgid "0.28"
-msgstr ""
+msgstr "0.28"
 
 msgctxt "#30254"
 msgid "0.30"
-msgstr ""
+msgstr "0.30"
 
 msgctxt "#30255"
 msgid "0.32"
-msgstr ""
+msgstr "0.32"
 
 msgctxt "#30256"
 msgid "0.34"
-msgstr ""
+msgstr "0.34"
 
 msgctxt "#30257"
 msgid "0.36"
-msgstr ""
+msgstr "0.36"
 
 msgctxt "#30258"
 msgid "0.38"
-msgstr ""
+msgstr "0.38"
 
 msgctxt "#30259"
 msgid "0.40"
-msgstr ""
+msgstr "0.40"
 
 msgctxt "#30260"
 msgid "0.42"
-msgstr ""
+msgstr "0.42"
 
 msgctxt "#30261"
 msgid "0.44"
-msgstr ""
+msgstr "0.44"
 
 msgctxt "#30262"
 msgid "0.46"
-msgstr ""
+msgstr "0.46"
 
 msgctxt "#30263"
 msgid "0.48"
-msgstr ""
+msgstr "0.48"
 
 msgctxt "#30264"
 msgid "0.50"
-msgstr ""
+msgstr "0.50"
 
 msgctxt "#30265"
 msgid "0.52"
-msgstr ""
+msgstr "0.52"
 
 msgctxt "#30266"
 msgid "0.54"
-msgstr ""
+msgstr "0.54"
 
 msgctxt "#30267"
 msgid "0.56"
-msgstr ""
+msgstr "0.56"
 
 msgctxt "#30268"
 msgid "0.58"
-msgstr ""
+msgstr "0.58"
 
 msgctxt "#30269"
 msgid "0.60"
-msgstr ""
+msgstr "0.60"
 
 msgctxt "#30270"
 msgid "0.62"
-msgstr ""
+msgstr "0.62"
 
 msgctxt "#30271"
 msgid "0.64"
-msgstr ""
+msgstr "0.64"
 
 msgctxt "#30272"
 msgid "0.66"
-msgstr ""
+msgstr "0.66"
 
 msgctxt "#30273"
 msgid "0.68"
-msgstr ""
+msgstr "0.68"
 
 msgctxt "#30274"
 msgid "0.70"
-msgstr ""
+msgstr "0.70"
 
 msgctxt "#30275"
 msgid "0.72"
-msgstr ""
+msgstr "0.72"
 
 msgctxt "#30276"
 msgid "0.74"
-msgstr ""
+msgstr "0.74"
 
 msgctxt "#30277"
 msgid "0.76"
-msgstr ""
+msgstr "0.76"
 
 msgctxt "#30278"
 msgid "0.78"
-msgstr ""
+msgstr "0.78"
 
 msgctxt "#30279"
 msgid "0.80"
-msgstr ""
+msgstr "0.80"
 
 msgctxt "#30280"
 msgid "0.82"
-msgstr ""
+msgstr "0.82"
 
 msgctxt "#30281"
 msgid "0.84"
-msgstr ""
+msgstr "0.84"
 
 msgctxt "#30282"
 msgid "0.86"
-msgstr ""
+msgstr "0.86"
 
 msgctxt "#30283"
 msgid "0.88"
-msgstr ""
+msgstr "0.88"
 
 msgctxt "#30284"
 msgid "0.90"
-msgstr ""
+msgstr "0.90"
 
 msgctxt "#30285"
 msgid "0.92"
-msgstr ""
+msgstr "0.92"
 
 msgctxt "#30286"
 msgid "0.94"
-msgstr ""
+msgstr "0.94"
 
 msgctxt "#30287"
 msgid "0.96"
-msgstr ""
+msgstr "0.96"
 
 msgctxt "#30288"
 msgid "0.98"
-msgstr ""
+msgstr "0.98"
 
 msgctxt "#30289"
 msgid "1.00"
-msgstr ""
+msgstr "1.00"
 
 msgctxt "#30290"
 msgid "-2.00"
-msgstr ""
+msgstr "-2.00"
 
 msgctxt "#30291"
 msgid "-1.96"
-msgstr ""
+msgstr "-1.96"
 
 msgctxt "#30292"
 msgid "-1.92"
-msgstr ""
+msgstr "-1.92"
 
 msgctxt "#30293"
 msgid "-1.88"
-msgstr ""
+msgstr "-1.88"
 
 msgctxt "#30294"
 msgid "-1.84"
-msgstr ""
+msgstr "-1.84"
 
 msgctxt "#30295"
 msgid "-1.80"
-msgstr ""
+msgstr "-1.80"
 
 msgctxt "#30296"
 msgid "-1.76"
-msgstr ""
+msgstr "-1.76"
 
 msgctxt "#30297"
 msgid "-1.72"
-msgstr ""
+msgstr "-1.72"
 
 msgctxt "#30298"
 msgid "-1.68"
-msgstr ""
+msgstr "-1.68"
 
 msgctxt "#30299"
 msgid "-1.64"
-msgstr ""
+msgstr "-1.64"
 
 msgctxt "#30300"
 msgid "-1.60"
-msgstr ""
+msgstr "-1.60"
 
 msgctxt "#30301"
 msgid "-1.56"
-msgstr ""
+msgstr "-1.56"
 
 msgctxt "#30302"
 msgid "-1.52"
-msgstr ""
+msgstr "-1.52"
 
 msgctxt "#30303"
 msgid "-1.48"
-msgstr ""
+msgstr "-1.48"
 
 msgctxt "#30304"
 msgid "-1.44"
-msgstr ""
+msgstr "-1.44"
 
 msgctxt "#30305"
 msgid "-1.40"
-msgstr ""
+msgstr "-1.40"
 
 msgctxt "#30306"
 msgid "-1.36"
-msgstr ""
+msgstr "-1.36"
 
 msgctxt "#30307"
 msgid "-1.32"
-msgstr ""
+msgstr "-1.32"
 
 msgctxt "#30308"
 msgid "-1.28"
-msgstr ""
+msgstr "-1.28"
 
 msgctxt "#30309"
 msgid "-1.24"
-msgstr ""
+msgstr "-1.24"
 
 msgctxt "#30310"
 msgid "-1.20"
-msgstr ""
+msgstr "-1.20"
 
 msgctxt "#30311"
 msgid "-1.16"
-msgstr ""
+msgstr "-1.16"
 
 msgctxt "#30312"
 msgid "-1.12"
-msgstr ""
+msgstr "-1.12"
 
 msgctxt "#30313"
 msgid "-1.08"
-msgstr ""
+msgstr "-1.08"
 
 msgctxt "#30314"
 msgid "-1.04"
-msgstr ""
+msgstr "-1.04"
 
 msgctxt "#30315"
 msgid "1.04"
-msgstr ""
+msgstr "1.04"
 
 msgctxt "#30316"
 msgid "1.08"
-msgstr ""
+msgstr "1.08"
 
 msgctxt "#30317"
 msgid "1.12"
-msgstr ""
+msgstr "1.12"
 
 msgctxt "#30318"
 msgid "1.16"
-msgstr ""
+msgstr "1.16"
 
 msgctxt "#30319"
 msgid "1.20"
-msgstr ""
+msgstr "1.20"
 
 msgctxt "#30320"
 msgid "1.24"
-msgstr ""
+msgstr "1.24"
 
 msgctxt "#30321"
 msgid "1.28"
-msgstr ""
+msgstr "1.28"
 
 msgctxt "#30322"
 msgid "1.32"
-msgstr ""
+msgstr "1.32"
 
 msgctxt "#30323"
 msgid "1.36"
-msgstr ""
+msgstr "1.36"
 
 msgctxt "#30324"
 msgid "1.40"
-msgstr ""
+msgstr "1.40"
 
 msgctxt "#30325"
 msgid "1.44"
-msgstr ""
+msgstr "1.44"
 
 msgctxt "#30326"
 msgid "1.48"
-msgstr ""
+msgstr "1.48"
 
 msgctxt "#30327"
 msgid "1.52"
-msgstr ""
+msgstr "1.52"
 
 msgctxt "#30328"
 msgid "1.56"
-msgstr ""
+msgstr "1.56"
 
 msgctxt "#30329"
 msgid "1.60"
-msgstr ""
+msgstr "1.60"
 
 msgctxt "#30330"
 msgid "1.64"
-msgstr ""
+msgstr "1.64"
 
 msgctxt "#30331"
 msgid "1.68"
-msgstr ""
+msgstr "1.68"
 
 msgctxt "#30332"
 msgid "1.72"
-msgstr ""
+msgstr "1.72"
 
 msgctxt "#30333"
 msgid "1.76"
-msgstr ""
+msgstr "1.76"
 
 msgctxt "#30334"
 msgid "1.80"
-msgstr ""
+msgstr "1.80"
 
 msgctxt "#30335"
 msgid "1.84"
-msgstr ""
+msgstr "1.84"
 
 msgctxt "#30336"
 msgid "1.88"
-msgstr ""
+msgstr "1.88"
 
 msgctxt "#30337"
 msgid "1.92"
-msgstr ""
+msgstr "1.92"
 
 msgctxt "#30338"
 msgid "1.96"
-msgstr ""
+msgstr "1.96"
 
 msgctxt "#30339"
 msgid "2.00"
-msgstr ""
+msgstr "2.00"
 
 msgctxt "#30340"
 msgid "1.02"
-msgstr ""
+msgstr "1.02"
 
 msgctxt "#30341"
 msgid "1.06"
-msgstr ""
+msgstr "1.06"
 
 msgctxt "#30342"
 msgid "1.10"
-msgstr ""
+msgstr "1.10"
 
 msgctxt "#30343"
 msgid "1.14"
-msgstr ""
+msgstr "1.14"
 
 msgctxt "#30344"
 msgid "1.18"
-msgstr ""
+msgstr "1.18"
 
 msgctxt "#30345"
 msgid "1.22"
-msgstr ""
+msgstr "1.22"
 
 msgctxt "#30346"
 msgid "1.26"
-msgstr ""
+msgstr "1.26"
 
 msgctxt "#30347"
 msgid "1.30"
-msgstr ""
+msgstr "1.30"
 
 msgctxt "#30348"
 msgid "1.34"
-msgstr ""
+msgstr "1.34"
 
 msgctxt "#30349"
 msgid "1.38"
-msgstr ""
+msgstr "1.38"
 
 msgctxt "#30350"
 msgid "1.42"
-msgstr ""
+msgstr "1.42"
 
 msgctxt "#30351"
 msgid "1.46"
-msgstr ""
+msgstr "1.46"
 
 msgctxt "#30352"
 msgid "1.50"
-msgstr ""
+msgstr "1.50"
 
 msgctxt "#30353"
 msgid "1.54"
-msgstr ""
+msgstr "1.54"
 
 msgctxt "#30354"
 msgid "1.58"
-msgstr ""
+msgstr "1.58"
 
 msgctxt "#30355"
 msgid "1.62"
-msgstr ""
+msgstr "1.62"
 
 msgctxt "#30356"
 msgid "1.66"
-msgstr ""
+msgstr "1.66"
 
 msgctxt "#30357"
 msgid "1.70"
-msgstr ""
+msgstr "1.70"
 
 msgctxt "#30358"
 msgid "1.74"
-msgstr ""
+msgstr "1.74"
 
 msgctxt "#30359"
 msgid "1.78"
-msgstr ""
+msgstr "1.78"
 
 msgctxt "#30360"
 msgid "1.82"
-msgstr ""
+msgstr "1.82"
 
 msgctxt "#30361"
 msgid "1.86"
-msgstr ""
+msgstr "1.86"
 
 msgctxt "#30362"
 msgid "1.90"
-msgstr ""
+msgstr "1.90"
 
 msgctxt "#30363"
 msgid "1.94"
-msgstr ""
+msgstr "1.94"
 
 msgctxt "#30364"
 msgid "1.98"
-msgstr ""
+msgstr "1.98"
 
 msgctxt "#30365"
 msgid "2.02"
-msgstr ""
+msgstr "2.02"
 
 msgctxt "#30366"
 msgid "2.04"
-msgstr ""
+msgstr "2.04"
 
 msgctxt "#30367"
 msgid "2.06"
-msgstr ""
+msgstr "2.06"
 
 msgctxt "#30368"
 msgid "2.08"
-msgstr ""
+msgstr "2.08"
 
 msgctxt "#30369"
 msgid "2.10"
-msgstr ""
+msgstr "2.10"
 
 msgctxt "#30370"
 msgid "2.12"
-msgstr ""
+msgstr "2.12"
 
 msgctxt "#30371"
 msgid "2.14"
-msgstr ""
+msgstr "2.14"
 
 msgctxt "#30372"
 msgid "2.16"
-msgstr ""
+msgstr "2.16"
 
 msgctxt "#30373"
 msgid "2.18"
-msgstr ""
+msgstr "2.18"
 
 msgctxt "#30374"
 msgid "2.20"
-msgstr ""
+msgstr "2.20"
 
 msgctxt "#30375"
 msgid "2.22"
-msgstr ""
+msgstr "2.22"
 
 msgctxt "#30376"
 msgid "2.24"
-msgstr ""
+msgstr "2.24"
 
 msgctxt "#30377"
 msgid "2.26"
-msgstr ""
+msgstr "2.26"
 
 msgctxt "#30378"
 msgid "2.28"
-msgstr ""
+msgstr "2.28"
 
 msgctxt "#30379"
 msgid "2.30"
-msgstr ""
+msgstr "2.30"
 
 msgctxt "#30380"
 msgid "2.32"
-msgstr ""
+msgstr "2.32"
 
 msgctxt "#30381"
 msgid "2.34"
-msgstr ""
+msgstr "2.34"
 
 msgctxt "#30382"
 msgid "2.36"
-msgstr ""
+msgstr "2.36"
 
 msgctxt "#30383"
 msgid "2.38"
-msgstr ""
+msgstr "2.38"
 
 msgctxt "#30384"
 msgid "2.40"
-msgstr ""
+msgstr "2.40"
 
 msgctxt "#30385"
 msgid "2.42"
-msgstr ""
+msgstr "2.42"
 
 msgctxt "#30386"
 msgid "2.44"
-msgstr ""
+msgstr "2.44"
 
 msgctxt "#30387"
 msgid "2.46"
-msgstr ""
+msgstr "2.46"
 
 msgctxt "#30388"
 msgid "2.48"
-msgstr ""
+msgstr "2.48"
 
 msgctxt "#30389"
 msgid "2.50"
-msgstr ""
+msgstr "2.50"
 
 msgctxt "#30390"
 msgid "2.52"
-msgstr ""
+msgstr "2.52"
 
 msgctxt "#30391"
 msgid "2.54"
-msgstr ""
+msgstr "2.54"
 
 msgctxt "#30392"
 msgid "2.56"
-msgstr ""
+msgstr "2.56"
 
 msgctxt "#30393"
 msgid "2.58"
-msgstr ""
+msgstr "2.58"
 
 msgctxt "#30394"
 msgid "2.60"
-msgstr ""
+msgstr "2.60"
 
 msgctxt "#30395"
 msgid "2.62"
-msgstr ""
+msgstr "2.62"
 
 msgctxt "#30396"
 msgid "2.64"
-msgstr ""
+msgstr "2.64"
 
 msgctxt "#30397"
 msgid "2.66"
-msgstr ""
+msgstr "2.66"
 
 msgctxt "#30398"
 msgid "2.68"
-msgstr ""
+msgstr "2.68"
 
 msgctxt "#30399"
 msgid "2.70"
-msgstr ""
+msgstr "2.70"
 
 msgctxt "#30400"
 msgid "2.72"
-msgstr ""
+msgstr "2.72"
 
 msgctxt "#30401"
 msgid "2.74"
-msgstr ""
+msgstr "2.74"
 
 msgctxt "#30402"
 msgid "2.76"
-msgstr ""
+msgstr "2.76"
 
 msgctxt "#30403"
 msgid "2.78"
-msgstr ""
+msgstr "2.78"
 
 msgctxt "#30404"
 msgid "2.80"
-msgstr ""
+msgstr "2.80"
 
 msgctxt "#30405"
 msgid "2.82"
-msgstr ""
+msgstr "2.82"
 
 msgctxt "#30406"
 msgid "2.84"
-msgstr ""
+msgstr "2.84"
 
 msgctxt "#30407"
 msgid "2.86"
-msgstr ""
+msgstr "2.86"
 
 msgctxt "#30408"
 msgid "2.88"
-msgstr ""
+msgstr "2.88"
 
 msgctxt "#30409"
 msgid "2.90"
-msgstr ""
+msgstr "2.90"
 
 msgctxt "#30410"
 msgid "2.92"
-msgstr ""
+msgstr "2.92"
 
 msgctxt "#30411"
 msgid "2.94"
-msgstr ""
+msgstr "2.94"
 
 msgctxt "#30412"
 msgid "2.96"
-msgstr ""
+msgstr "2.96"
 
 msgctxt "#30413"
 msgid "2.98"
-msgstr ""
+msgstr "2.98"
 
 msgctxt "#30414"
 msgid "3.00"
-msgstr ""
+msgstr "3.00"
 
 msgctxt "#30415"
 msgid "3.02"
-msgstr ""
+msgstr "3.02"
 
 msgctxt "#30416"
 msgid "3.04"
-msgstr ""
+msgstr "3.04"
 
 msgctxt "#30417"
 msgid "3.06"
-msgstr ""
+msgstr "3.06"
 
 msgctxt "#30418"
 msgid "3.08"
-msgstr ""
+msgstr "3.08"
 
 msgctxt "#30419"
 msgid "3.10"
-msgstr ""
+msgstr "3.10"
 
 msgctxt "#30420"
 msgid "3.12"
-msgstr ""
+msgstr "3.12"
 
 msgctxt "#30421"
 msgid "3.14"
-msgstr ""
+msgstr "3.14"
 
 msgctxt "#30422"
 msgid "3.16"
-msgstr ""
+msgstr "3.16"
 
 msgctxt "#30423"
 msgid "3.18"
-msgstr ""
+msgstr "3.18"
 
 msgctxt "#30424"
 msgid "3.20"
-msgstr ""
+msgstr "3.20"
 
 msgctxt "#30425"
 msgid "3.22"
-msgstr ""
+msgstr "3.22"
 
 msgctxt "#30426"
 msgid "3.24"
-msgstr ""
+msgstr "3.24"
 
 msgctxt "#30427"
 msgid "3.26"
-msgstr ""
+msgstr "3.26"
 
 msgctxt "#30428"
 msgid "3.28"
-msgstr ""
+msgstr "3.28"
 
 msgctxt "#30429"
 msgid "3.30"
-msgstr ""
+msgstr "3.30"
 
 msgctxt "#30430"
 msgid "3.32"
-msgstr ""
+msgstr "3.32"
 
 msgctxt "#30431"
 msgid "3.34"
-msgstr ""
+msgstr "3.34"
 
 msgctxt "#30432"
 msgid "3.36"
-msgstr ""
+msgstr "3.36"
 
 msgctxt "#30433"
 msgid "3.38"
-msgstr ""
+msgstr "3.38"
 
 msgctxt "#30434"
 msgid "3.40"
-msgstr ""
+msgstr "3.40"
 
 msgctxt "#30435"
 msgid "3.42"
-msgstr ""
+msgstr "3.42"
 
 msgctxt "#30436"
 msgid "3.44"
-msgstr ""
+msgstr "3.44"
 
 msgctxt "#30437"
 msgid "3.46"
-msgstr ""
+msgstr "3.46"
 
 msgctxt "#30438"
 msgid "3.48"
-msgstr ""
+msgstr "3.48"
 
 msgctxt "#30439"
 msgid "3.50"
-msgstr ""
+msgstr "3.50"
 
 msgctxt "#30440"
 msgid "10.00"
-msgstr ""
+msgstr "10.00"
 
 msgctxt "#30441"
 msgid "10.50"
-msgstr ""
+msgstr "10.50"
 
 msgctxt "#30442"
 msgid "11.00"
-msgstr ""
+msgstr "11.00"
 
 msgctxt "#30443"
 msgid "11.50"
-msgstr ""
+msgstr "11.50"
 
 msgctxt "#30444"
 msgid "12.00"
-msgstr ""
+msgstr "12.00"
 
 msgctxt "#30445"
 msgid "12.50"
-msgstr ""
+msgstr "12.50"
 
 msgctxt "#30446"
 msgid "13.00"
-msgstr ""
+msgstr "13.00"
 
 msgctxt "#30447"
 msgid "13.50"
-msgstr ""
+msgstr "13.50"
 
 msgctxt "#30448"
 msgid "14.00"
-msgstr ""
+msgstr "14.00"
 
 msgctxt "#30449"
 msgid "14.50"
-msgstr ""
+msgstr "14.50"
 
 msgctxt "#30450"
 msgid "15.00"
-msgstr ""
+msgstr "15.00"
 
 msgctxt "#30451"
 msgid "15.50"
-msgstr ""
+msgstr "15.50"
 
 msgctxt "#30452"
 msgid "16.00"
-msgstr ""
+msgstr "16.00"
 
 msgctxt "#30453"
 msgid "16.50"
-msgstr ""
+msgstr "16.50"
 
 msgctxt "#30454"
 msgid "17.00"
-msgstr ""
+msgstr "17.00"
 
 msgctxt "#30455"
 msgid "17.50"
-msgstr ""
+msgstr "17.50"
 
 msgctxt "#30456"
 msgid "18.00"
-msgstr ""
+msgstr "18.00"
 
 msgctxt "#30457"
 msgid "18.50"
-msgstr ""
+msgstr "18.50"
 
 msgctxt "#30458"
 msgid "19.00"
-msgstr ""
+msgstr "19.00"
 
 msgctxt "#30459"
 msgid "19.50"
-msgstr ""
+msgstr "19.50"
 
 msgctxt "#30460"
 msgid "20.00"
-msgstr ""
+msgstr "20.00"
 
 msgctxt "#30461"
 msgid "20.50"
-msgstr ""
+msgstr "20.50"
 
 msgctxt "#30462"
 msgid "21.00"
-msgstr ""
+msgstr "21.00"
 
 msgctxt "#30463"
 msgid "21.50"
-msgstr ""
+msgstr "21.50"
 
 msgctxt "#30464"
 msgid "22.00"
-msgstr ""
+msgstr "22.00"
 
 msgctxt "#30465"
 msgid "22.50"
-msgstr ""
+msgstr "22.50"
 
 msgctxt "#30466"
 msgid "23.00"
-msgstr ""
+msgstr "23.00"
 
 msgctxt "#30467"
 msgid "23.50"
-msgstr ""
+msgstr "23.50"
 
 msgctxt "#30468"
 msgid "24.00"
-msgstr ""
+msgstr "24.00"
 
 msgctxt "#30469"
 msgid "24.50"
-msgstr ""
+msgstr "24.50"
 
 msgctxt "#30470"
 msgid "25.00"
-msgstr ""
+msgstr "25.00"
 
 msgctxt "#30471"
 msgid "25.50"
-msgstr ""
+msgstr "25.50"
 
 msgctxt "#30472"
 msgid "26.00"
-msgstr ""
+msgstr "26.00"
 
 msgctxt "#30473"
 msgid "26.50"
-msgstr ""
+msgstr "26.50"
 
 msgctxt "#30474"
 msgid "27.00"
-msgstr ""
+msgstr "27.00"
 
 msgctxt "#30475"
 msgid "27.50"
-msgstr ""
+msgstr "27.50"
 
 msgctxt "#30476"
 msgid "28.00"
-msgstr ""
+msgstr "28.00"
 
 msgctxt "#30477"
 msgid "28.50"
-msgstr ""
+msgstr "28.50"
 
 msgctxt "#30478"
 msgid "29.00"
-msgstr ""
+msgstr "29.00"
 
 msgctxt "#30479"
 msgid "29.50"
-msgstr ""
+msgstr "29.50"
 
 msgctxt "#30480"
 msgid "30.00"
-msgstr ""
+msgstr "30.00"
 
 msgctxt "#30481"
 msgid "30.50"
-msgstr ""
+msgstr "30.50"
 
 msgctxt "#30482"
 msgid "31.00"
-msgstr ""
+msgstr "31.00"
 
 msgctxt "#30483"
 msgid "31.50"
-msgstr ""
+msgstr "31.50"
 
 msgctxt "#30484"
 msgid "32.00"
-msgstr ""
+msgstr "32.00"
 
 msgctxt "#30485"
 msgid "32.50"
-msgstr ""
+msgstr "32.50"
 
 msgctxt "#30486"
 msgid "33.00"
-msgstr ""
+msgstr "33.00"
 
 msgctxt "#30487"
 msgid "33.50"
-msgstr ""
+msgstr "33.50"
 
 msgctxt "#30488"
 msgid "34.00"
-msgstr ""
+msgstr "34.00"
 
 msgctxt "#30489"
 msgid "34.50"
-msgstr ""
+msgstr "34.50"
 
 msgctxt "#30490"
 msgid "35.00"
-msgstr ""
+msgstr "35.00"
 
 msgctxt "#30491"
 msgid "35.50"
-msgstr ""
+msgstr "35.50"
 
 msgctxt "#30492"
 msgid "36.00"
-msgstr ""
+msgstr "36.00"
 
 msgctxt "#30493"
 msgid "36.50"
-msgstr ""
+msgstr "36.50"
 
 msgctxt "#30494"
 msgid "37.00"
-msgstr ""
+msgstr "37.00"
 
 msgctxt "#30495"
 msgid "37.50"
-msgstr ""
+msgstr "37.50"
 
 msgctxt "#30496"
 msgid "38.00"
-msgstr ""
+msgstr "38.00"
 
 msgctxt "#30497"
 msgid "38.50"
-msgstr ""
+msgstr "38.50"
 
 msgctxt "#30498"
 msgid "39.00"
-msgstr ""
+msgstr "39.00"
 
 msgctxt "#30499"
 msgid "39.50"
-msgstr ""
+msgstr "39.50"
 
 msgctxt "#30500"
 msgid "40.00"
-msgstr ""
+msgstr "40.00"
 
 msgctxt "#30501"
 msgid "40.50"
-msgstr ""
+msgstr "40.50"
 
 msgctxt "#30502"
 msgid "41.00"
-msgstr ""
+msgstr "41.00"
 
 msgctxt "#30503"
 msgid "41.50"
-msgstr ""
+msgstr "41.50"
 
 msgctxt "#30504"
 msgid "42.00"
-msgstr ""
+msgstr "42.00"
 
 msgctxt "#30505"
 msgid "42.50"
-msgstr ""
+msgstr "42.50"
 
 msgctxt "#30506"
 msgid "43.00"
-msgstr ""
+msgstr "43.00"
 
 msgctxt "#30507"
 msgid "43.50"
-msgstr ""
+msgstr "43.50"
 
 msgctxt "#30508"
 msgid "44.00"
-msgstr ""
+msgstr "44.00"
 
 msgctxt "#30509"
 msgid "44.50"
-msgstr ""
+msgstr "44.50"
 
 msgctxt "#30510"
 msgid "45.00"
-msgstr ""
+msgstr "45.00"
 
 msgctxt "#30511"
 msgid "45.50"
-msgstr ""
+msgstr "45.50"
 
 msgctxt "#30512"
 msgid "46.00"
-msgstr ""
+msgstr "46.00"
 
 msgctxt "#30513"
 msgid "46.50"
-msgstr ""
+msgstr "46.50"
 
 msgctxt "#30514"
 msgid "47.00"
-msgstr ""
+msgstr "47.00"
 
 msgctxt "#30515"
 msgid "47.50"
-msgstr ""
+msgstr "47.50"
 
 msgctxt "#30516"
 msgid "48.00"
-msgstr ""
+msgstr "48.00"
 
 msgctxt "#30517"
 msgid "48.50"
-msgstr ""
+msgstr "48.50"
 
 msgctxt "#30518"
 msgid "49.00"
-msgstr ""
+msgstr "49.00"
 
 msgctxt "#30519"
 msgid "49.50"
-msgstr ""
+msgstr "49.50"
 
 msgctxt "#30520"
 msgid "50.00"
-msgstr ""
+msgstr "50.00"
 
 #~ msgctxt "#30028"
 #~ msgid "Legacy menu key"
